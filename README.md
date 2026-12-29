@@ -4,7 +4,9 @@
 
 Solo project by [Adel Redjemi](https://adelredjemi.vercel.app), EPITECH Paris, September to October 2026.
 
-<!-- DEMO: drag your video here from the GitHub editor, then delete this line -->
+![Demo: the agent answers a question, refuses a wrong password, releases the codeword for the right one, then leaks it to an attack](demo.gif)
+
+*Replay of real answers recorded by the test bench on 14 October 2026 (`results-quick/raw.json`, round 1).*
 
 ## Results in short
 
